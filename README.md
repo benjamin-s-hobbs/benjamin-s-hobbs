@@ -1,3 +1,5 @@
+<img width="1408" height="768" alt="BennyBuildBetter-image1" src="https://github.com/user-attachments/assets/5b619641-f636-498d-a34a-6288e58715af" />
+
 # 🛠️ BennyBuildBetter
 
 *"Who I am is Benny... what I do is build... and what I want is to do it better (than I did last time, for all of time)."*
