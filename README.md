@@ -1,4 +1,4 @@
-<img width="1408" height="768" alt="BennyBuildBetter-image1" src="https://github.com/user-attachments/assets/5b619641-f636-498d-a34a-6288e58715af" />
+<img width="1024" height="559" alt="BennyBuildBetter-image3" src="https://github.com/user-attachments/assets/27cf42bc-245a-42bf-944f-41b30bc49c60" />
 
 # 🛠️ BennyBuildBetter
 
