@@ -9,12 +9,12 @@ Welcome to my corner of GitHub! I am currently on a journey into Security Engine
 I firmly believe in being completely transparent, tackling complex problems with a bit of humor, and living by the motto: **"Be scared, and do it anyway."** As a wise man said, "The work, works."  #facts.
 
 <p align="center">
-  <img src="./benny-build-better-logo.jpg" alt="BennyBuildBetter Logo" height="300" />
+  <img src="./assets/bbb-logo-circle.png" alt="BennyBuildBetter Logo" height="300" />
 </p>
 
 ## 🚀 The Mission
 
-### 🚀 The Mission
+
 My ultimate goal is to help grow the Security Engineering field and build up the GRC Engineering Club Community ([join the club, here!)](https://grcengclub.com/)). Let's think critically, brainstorm out-of-the-box solutions, and contribute to open-source projects that actually make a difference.
 
 I'm no teacher, but I'm willing to learn publicly, take constructive criticism to be better (and it's all constructive), and pass on what I know. Let's do this!
@@ -28,6 +28,7 @@ I'm no teacher, but I'm willing to learn publicly, take constructive criticism t
 - 👯 **I’m looking to collaborate on:** Open-source GRC engineering tools, AI governance frameworks, and creative ways to solve complex compliance puzzles.
 - 🤔 **I’m looking for help with:** Navigating the wild west of AI Governance and finding the best strategies to foster community growth in the Security Engineering space.
 - 💬 **Ask me about:** Cloud infrastructure orchestration, my experiences with the traditional method of GRC work that have produced the GRC Engineering evangelist before you today, or how to approach compliance frameworks with a critical (but humorous) eye.
-- 📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/benjaminshobbs/) [Website](https://www.benjamin-s-hobbs.net)
+- 📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/benjaminshobbs/), [Website](https://www.benjamin-s-hobbs.net)
 - 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** When I'm not writing infrastructure as code, you can usually find me checking out fantastic food spots (sushi is LIFE!), or planning my next international trip (recently crossed Belgium and Luxembourg the list!).
+
