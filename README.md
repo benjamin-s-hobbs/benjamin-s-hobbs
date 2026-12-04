@@ -2,11 +2,17 @@
 
 # 🛠️ BennyBuildBetter
 
-*"Who I am is Benny... what I do is build... and what I want is to do it better (than I did last time, for all of time)."*
+*"Who I am is Benny... what I do is build... and what I want is to do it better (than I did last time, for the rest of time)."*
 
-Welcome to my corner of GitHub! I am currently on a journey into Security Engineering, with a heavy focus on **GRC Engineering** and **AI Governance**. I'm bringing everyone along for the ride. 
+Welcome to my corner of GitHub! I am currently on a journey into Security Engineering, with a heavy focus on **GRC Engineering** and **AI Governance**. I'm bringing everyone along for the ride. This is BennyBuildBetter!
 
 I firmly believe in being completely transparent, tackling complex problems with a bit of humor, and living by the motto: **"Be scared, and do it anyway."** As a wise man said, "The work, works."  #facts.
+
+<p align="center">
+  <img src="./benny-build-better-logo.jpg" alt="BennyBuildBetter Logo" height="300" />
+</p>
+
+## 🚀 The Mission
 
 ### 🚀 The Mission
 My ultimate goal is to help grow the Security Engineering field and build up the GRC Engineering Club Community ([join the club, here!)](https://grcengclub.com/)). Let's think critically, brainstorm out-of-the-box solutions, and contribute to open-source projects that actually make a difference.
